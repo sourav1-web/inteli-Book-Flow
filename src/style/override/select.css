@@ -1,0 +1,66 @@
+@layer components {
+  /* Control (input box) */
+  .rs__control {
+    @apply flex items-center rounded-lg border border-gray-400 dark:border-border text-foreground p-2 shadow-2xs transition-colors;
+  }
+  .rs__control--is-focused {
+    @apply border-primary dark:border-primary;
+  }
+
+  /* Value container */
+  .rs__value-container {
+    @apply flex-1 px-1;
+  }
+  .rs__single-value {
+    @apply text-foreground text-sm;
+  }
+  .rs__placeholder {
+    @apply text-muted-foreground text-sm;
+  }
+
+  /* Dropdown menu */
+  .rs__menu {
+    @apply mt-1 rounded-md border border-border bg-background shadow-lg z-50;
+    pointer-events: auto !important;
+  }
+  .rs__menu-list {
+    @apply max-h-60 overflow-y-auto p-1;
+    pointer-events: auto !important;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+
+  /* Option items */
+  .rs__option {
+    @apply px-3 py-1 my-1 cursor-pointer rounded-sm transition-colors text-foreground;
+  }
+  .rs__option--is-focused {
+    @apply bg-accent text-accent-foreground;
+  }
+  .rs__option--is-selected {
+    @apply bg-accent text-accent-foreground;
+  }
+  .rs__option--is-disabled {
+    @apply text-muted-foreground cursor-not-allowed;
+  }
+
+  /* Indicators */
+  .rs__indicator {
+    @apply px-2 text-muted-foreground;
+  }
+  .rs__indicator-separator {
+    @apply hidden;
+  }
+  .rs__dropdown-indicator {
+    @apply text-muted-foreground hover:text-primary p-0 ms-0.5 transition-colors;
+  }
+  .rs__clear-indicator {
+    @apply text-primary hover:text-destructive cursor-pointer p-0;
+  }
+
+  /* No options */
+  .rs__no-options-message {
+    @apply p-2 text-sm text-muted-foreground;
+  }
+}
+
